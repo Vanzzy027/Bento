@@ -1,0 +1,356 @@
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  padding: 20px;
+  margin: 0;
+  background-color: rgb(156, 156, 156);
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh; 
+}
+
+.container {
+  width: 95%;
+  max-width: 1200px;
+  display: grid;
+  gap: 1em;
+  padding: 10px;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 14em 14em 14em;
+  grid-template-areas:
+       "seven one one four"
+       "seven two three four"
+       "seven six five five";
+}
+
+.seven-eight {
+  grid-area: seven;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 1em;
+}
+
+/* Card 1 */
+.card1 {
+  background-color: hsl(256, 75%, 52%);
+  color: hsl(0, 0%, 100%);
+  grid-area: one;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.card1 h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.card1 h4 {
+  font-size: 15px;
+}
+
+.card1 img {
+  max-width: 90%;
+  height: auto;
+}
+
+/* Card 2 */
+.card2 {
+  background-color: hsl(31, 66%, 93%);
+  color: hsl(0, 0%, 7%);
+  grid-area: two;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.card2 h2 {
+  font-size: 2.1rem;
+  margin-top: 0.5rem;
+}
+
+.card2 img {
+  height: auto;
+  max-width: 100%;
+}
+
+/* Card 3 */
+.card3 {
+  background-color: hsl(39, 100%, 71%);
+  color: hsl(0, 0%, 7%);
+  grid-area: three;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.card3 h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.card3 img {
+  max-width: 100%;
+  height: 60%;
+}
+
+/* Card 4 */
+.card4 {
+  background-color: hsl(254, 88%, 90%);
+  color: hsl(0, 0%, 7%);
+  grid-area: four;
+  border-radius: 10px;
+  display: flex;
+  grid-row: span 2;
+  flex-direction: column;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.card4 h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.7rem;
+}
+
+.card4 h4 {
+  font-size: 1.2rem;
+  padding-bottom: 40px;
+}
+
+.card4 img {
+  width: 100%;
+  height: 100%;
+  padding: 10px 0 0 10px;
+}
+
+/* Card 5 */
+.card5 {
+  background-color: hsl(256, 72%, 49%);
+  color: hsl(0, 0%, 100%);
+  grid-area: five;
+  border-radius: 10px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  overflow: hidden;
+  padding: 1em;
+}
+
+.card5 h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Card 6 */
+.card6 {
+  background-color: hsl(31, 66%, 93%);
+  color: hsl(0, 0%, 7%);
+  grid-area: six;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.card6 h2 {
+  font-size: 2rem;
+  margin-bottom: 0.1rem;
+}
+
+.card6 h3 {
+  font-size: 1rem;
+}
+
+.card6 img {
+  width: 100%;
+  height: 90%;
+  padding: 0 0 10px 0;
+}
+
+/* Card 7 */
+.card7 {
+  background-color: hsl(31, 66%, 93%);
+  color: hsl(0, 0%, 7%);
+  grid-area: seven;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+  overflow: hidden;
+  grid-row: 1;
+}
+
+.card7 h2 {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+.card7 img {
+  width: 70%;
+  height: auto;
+  padding: 0.5rem;
+}
+
+/* Card 8 */
+.card8 {
+  background-color: hsl(39, 100%, 71%);
+  color: hsl(0, 0%, 7%);
+  grid-area: seven;
+  grid-row: 2;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 8px 4px;
+  overflow: hidden;
+}
+
+.card8 h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.card5 img,
+.card8 img {
+  width: 95%;
+  height: 90%;
+  object-fit: contain;
+  display: flex;
+  justify-content: center;
+  border-radius: 8px;
+  padding: 0.7rem;
+}
+
+/* Extra Styling */
+#x {
+  color: yellow;
+}
+
+#quicker {
+  display: block;
+  color: rgb(91, 28, 150);
+  font-style: italic;
+}
+
+/* Tablet View */
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas:
+      "one two"
+      "five four"
+      "three six"
+      "seven seven";
+  }
+
+  .seven-eight {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  .card7 {
+    grid-area: seven;
+    grid-column: 1;
+  }
+
+  .card8 {
+    grid-area: seven;
+    grid-column: 2;
+  }
+
+  .card1 img,
+  .card2 img,
+  .card3 img,
+  .card4 img,
+  .card5 img,
+  .card6 img,
+  .card7 img,
+  .card8 img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .card1 h2,
+  .card2 h2,
+  .card3 h2,
+  .card4 h2,
+  .card5 h2,
+  .card6 h2,
+  .card7 h2,
+  .card8 h2 {
+    font-size: 1.4rem;
+  }
+
+  .card5 {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Phone View */
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "one"
+      "two"
+      "three"
+      "four"
+      "six"
+      "five"
+      "seven";
+  }
+
+  .card1, .card2, .card3, .card4,
+  .card5, .card6, .card7, .card8 {
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .card1 img,
+  .card2 img,
+  .card3 img,
+  .card4 img,
+  .card5 img,
+  .card6 img,
+  .card7 img,
+  .card8 img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .card1 h2,
+  .card2 h2,
+  .card3 h2,
+  .card4 h2,
+  .card5 h2,
+  .card6 h2,
+  .card7 h2,
+  .card8 h2 {
+    font-size: 1.2rem;
+  }
+
+  .card5 h2 {
+    font-size: 1.5rem;
+  }
+}
